@@ -1,1 +1,1 @@
-# GenAI_workshop
+# GenAI workshop
